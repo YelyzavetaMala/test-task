@@ -12,6 +12,12 @@ button {
   cursor: pointer;
 }
 
+/* Task-1 */
+.task-1 {
+  display: flex;
+  justify-content: center;
+}
+
 .product-card {
   width: 280px;
   height: 400px;
@@ -44,7 +50,7 @@ button {
 .product-title {
   font-size: 18px;
   font-weight: 700;
-  margin: 20px 0 8px;
+  margin: 24px 0 12px;
   text-align: center;
 }
 
@@ -80,9 +86,9 @@ button {
 
 .cart-btn {
   font-size: 16px;
-  border: none;
+  border: 1px solid transparent;
   border-radius: 8px;
-  padding: 4px 8px;
+  padding: 8px 12px;
   background: #ff9046;
   color: rgb(255, 253, 253);
   transition: background 0.3s ease;
@@ -96,8 +102,80 @@ button {
 
 .favorite-btn {
   background-color: transparent;
+  border: none;
+  width: 34px;
+  height: 34px;
 }
 
 .icon-heart {
-  fill: #ff9046;
+  fill: rgb(252, 164, 164);
+  margin-top: 4px;
+}
+
+.icon-heart:hover {
+  fill: firebrick;
+}
+
+/* Task-2 */
+
+.nav-menu {
+  background-color: #fdfcfc;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu > li {
+  flex: 1;
+}
+
+.menu a {
+  display: block;
+  text-decoration: none;
+  color: #292929;
+  padding: 8px 4px;
+}
+
+.menu a:hover {
+  background-color: #ff9046;
+  color: rgb(255, 253, 253);
+}
+
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffccaa;
+  min-width: 180px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.submenu li a {
+  padding: 8px 12px;
+  color: rgb(255, 253, 253);
+}
+
+.submenu li a:hover {
+  background-color: #ff9046;
+}
+
+.menu li:hover > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
